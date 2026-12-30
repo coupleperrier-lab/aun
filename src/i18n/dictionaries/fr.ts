@@ -161,7 +161,6 @@ const fr: CareiDictionary = {
       { value: '150+', label: 'Annonces disponibles en stock', isDynamicCount: true },
       { value: '24h', label: 'Réponse & devis rapide' },
       { value: 'Garantie', label: 'Véhicules révisés & contrôlés' },
-      { value: 'Cusset (03)', label: 'Livraison France & Europe' },
     ],
   },
   trustBar: [
@@ -184,61 +183,61 @@ const fr: CareiDictionary = {
   ],
   categories: {
     'conteneurs-maritimes': {
-      name: 'Conteneurs Maritimes',
-      shortName: 'Maritimes',
-      tagline: 'Norme ISO & CSC • 8 à 40 pieds High Cube',
+      name: 'Véhicules Utilitaires',
+      shortName: 'Utilitaires',
+      tagline: 'Fourgons, utilitaires & SUV professionnels',
       description:
-        'Conteneurs Dry neufs, 1er voyage et occasion contrôlée pour le stockage sécurisé, l’export ou l’atelier.',
+        'Utilitaires révisés et garantis (Citroën, Volkswagen, Renault, Mercedes) prêts à prendre la route.',
     },
     remorques: {
-      name: 'Remorques & Vans',
+      name: 'Remorques & Vans Chevaux',
       shortName: 'Remorques & Vans',
-      tagline: 'Cheval Liberté, Debon & Böckmann',
+      tagline: 'Böckmann, Cheval Liberté & Brian James',
       description:
-        'Vans chevaux, fourgons aérodynamiques et remorques bennes hydrauliques avec suspension Pullman 2 ou WCF.',
+        'Vans chevaux, remorques porte-voitures, fourgons et bennes hydrauliques neufs et d’occasion contrôlés.',
     },
     'conteneurs-isoles': {
-      name: 'Conteneurs Isolés',
-      shortName: 'Isolés',
-      tagline: 'Isolation thermique & pack électricité',
+      name: 'Caravanes',
+      shortName: 'Caravanes',
+      tagline: 'Hobby, Adria, Kabe & Cabby',
       description:
-        'Panneaux sandwich isolants, revêtement bois et tableau électrique pré-câblé pour atelier ou stockage sensible.',
+        'Caravanes de tourisme et grand confort toutes saisons, contrôlées et prêtes pour vos voyages.',
     },
     'conteneurs-frigorifiques': {
-      name: 'Conteneurs Frigorifiques',
-      shortName: 'Frigorifiques',
-      tagline: 'Reefer -25°C à +25°C • Agro & Pharma',
+      name: 'Camping-Cars',
+      shortName: 'Camping-Cars',
+      tagline: 'Hymer, Adria, Bürstner & Benimar',
       description:
-        'Groupes Carrier / Thermo King révisés avec certificat PTI, intérieur inox alimentaire et régulation précise.',
+        'Camping-cars profilés et intégraux révisés avec carnet d’entretien, prêts à partir.',
     },
     'conteneurs-offshores': {
-      name: 'Conteneurs Offshores',
-      shortName: 'Offshores',
-      tagline: 'Certifiés DNV 2.7-1 & EN 12079',
+      name: 'Machines Agricoles',
+      shortName: 'Machines Agricoles',
+      tagline: 'John Deere, Valtra, Massey Ferguson & New Holland',
       description:
-        'Structures renforcées haute résistance avec élingues certifiées pour chantiers maritimes, portuaires et industriels.',
+        'Tracteurs agricoles et moissonneuses-batteuses révisés pour vos exploitations.',
     },
     bungalows: {
-      name: 'Bungalows & Modulaires',
-      shortName: 'Bungalows',
-      tagline: 'Bureaux de chantier, studios & bases vie',
+      name: 'Camions & Engins Lourds',
+      shortName: 'Camions & Engins',
+      tagline: 'Scania, poids lourds & matériel TP',
       description:
-        'Modules habitables clé en main isolés avec vitrages double vitrage, éclairage LED et chauffage.',
+        'Camions poids lourds, camions chevaux et engins de chantier contrôlés pour les professionnels.',
     },
     accessoires: {
-      name: 'Accessoires & Sécurité',
+      name: 'Accessoires & Équipements',
       shortName: 'Accessoires',
-      tagline: 'Cadenas haute sécurité & équipements',
-      description: 'Cadenas haute sécurité, serrures et équipements pour sécuriser vos conteneurs.',
+      tagline: 'Équipements et accessoires véhicules',
+      description: 'Accessoires et équipements pour vos véhicules utilitaires, remorques et engins.',
     },
   },
   categoryBento: {
-    eyebrow: 'Nos 6 univers produits',
-    title: 'Des solutions adaptées à chaque projet',
+    eyebrow: 'Nos 6 univers véhicules & engins',
+    title: 'Des véhicules adaptés à chaque besoin',
     subtitle:
-      'Stockage industriel, chaîne du froid, chantier modulaire ou transport équestre : explorez notre catalogue réel en stock.',
-    offerSingular: 'offre',
-    offersPlural: 'offres',
+      'Utilitaires professionnels, remorques & vans chevaux, caravanes, camping-cars, machines agricoles et camions : explorez notre stock réel.',
+    offerSingular: 'annonce',
+    offersPlural: 'annonces',
     inStockSuffix: 'en stock',
     fromPricePrefix: 'À partir de',
     onQuote: 'Sur devis',
@@ -324,12 +323,12 @@ const fr: CareiDictionary = {
     },
   },
   trailerSpotlight: {
-    visualBadge: 'Pôle Transport & Équestre',
+    visualBadge: 'Pôle Remorques & Vans Chevaux',
     modelsInStockSuffix: 'modèles en parc',
     eyebrow: 'Univers Remorques & Vans',
-    title: 'Vans chevaux, fourgons & bennes professionnelles',
+    title: 'Vans chevaux, porte-voitures & bennes professionnelles',
     subtitle:
-      "En complément de nos conteneurs maritimes, CAREI propose une sélection dédiée de remorques fourgons aérodynamiques, bennes hydrauliques Debon et vans Cheval Liberté & Böckmann neufs et d'occasion révisés.",
+      "ROULEZ UTILITAIRES propose une large sélection de remorques Brian James, bennes hydrauliques et vans chevaux Böckmann & Cheval Liberté neufs et d'occasion révisés.",
     highlights: [
       {
         title: 'Suspensions Pullman 2 & WCF',
@@ -340,8 +339,8 @@ const fr: CareiDictionary = {
         desc: 'Châssis galvanisé à chaud et plancher alu imputrescible pour une durabilité maximale.',
       },
       {
-        title: 'Garantie constructeur & carte grise',
-        desc: 'Modèles neufs et occasions contrôlées, prêts à prendre la route avec documents conformes.',
+        title: 'Garantie & carte grise conforme',
+        desc: 'Modèles neufs et occasions contrôlées, prêts à prendre la route avec documents complets.',
       },
     ],
     onQuote: 'Sur devis',
@@ -350,51 +349,51 @@ const fr: CareiDictionary = {
     exploreAllTrailers: 'Voir toutes nos remorques & vans',
   },
   delivery: {
-    eyebrow: 'Logistique & mise en place',
-    title: 'De la commande à la pose sur votre terrain',
+    eyebrow: 'Logistique & livraison',
+    title: 'De la réservation à la livraison chez vous',
     subtitle:
-      'Nous gérons le transport routier, le déchargement par camion-grue et la vérification technique avant départ.',
+      'Nous gérons la révision complète, les démarches administratives et le transport sécurisé jusqu’à votre adresse.',
     steps: [
       {
         step: '01',
         title: 'Sélection & devis sous 24h',
         description:
-          'Choisissez votre unité en stock ou demandez un chiffrage précis incluant transport et options (isolation, électricité, peinture RAL).',
+          'Choisissez votre véhicule ou matériel en stock et recevez un chiffrage complet incluant transport et options.',
       },
       {
         step: '02',
-        title: 'Contrôle étanchéité & CSC',
+        title: 'Contrôle mécanique & révision',
         description:
-          'Chaque conteneur passe un contrôle rigoureux : joints de portes, plancher, structure acier et groupe froid pour les modèles reefer.',
+          'Chaque véhicule, remorque ou machine agricole passe un contrôle technique et mécanique complet avant départ.',
       },
       {
         step: '03',
         title: 'Validation & financement',
         description:
-          'Règlement sécurisé par virement, carte ou solution de financement pro adaptée aux entreprises et collectivités.',
+          'Règlement sécurisé par virement, carte ou solution de financement adaptée aux professionnels et particuliers.',
       },
       {
         step: '04',
-        title: 'Livraison & pose camion-grue',
+        title: 'Livraison France & Europe',
         description:
-          'Expédition en 5 à 10 jours ouvrés en France et dans 10 pays d’Europe, avec déchargement précis à la grue sur votre terrain ou chantier.',
+          'Acheminement rapide par transporteur spécialisé ou plateau porte-engins directement à votre domicile ou entreprise.',
       },
     ],
     europeEyebrow: 'Réseau de livraison européen',
     europeTitle: 'Livraison directe en France et dans 10 pays d’Europe',
     europeSubtitle:
-      'Grâce à notre réseau de transporteurs spécialisés, nous assurons l’acheminement et le déchargement par camion-grue dans les pays suivants :',
-    checklistEyebrow: 'Préparer votre livraison',
-    checklistTitle: "3 vérifications simples avant l'arrivée du camion-grue",
+      'Grâce à notre réseau de transporteurs spécialisés, nous assurons la livraison sécurisée dans les pays suivants :',
+    checklistEyebrow: 'Votre achat en toute sérénité',
+    checklistTitle: '3 engagements inclus sur chaque livraison',
     checklist: [
-      'Accès poids lourd dégagé (largeur min. 3 m, hauteur libre 4,20 m)',
-      'Sol stabilisé et plan (enrobé, béton, grave compactée ou 4 plots béton aux coins)',
-      'Positionnement au centimètre près par bras de grue latéral jusqu’à 6 m du camion',
+      'Véhicule ou équipement livré révisé avec documents complets et conformes',
+      'Suivi transparent de la préparation jusqu’au rendez-vous de livraison',
+      'Garantie incluse et service après-vente réactif joignable au +33 774367737',
     ],
   },
   testimonials: {
     eyebrow: 'Retours clients vérifiés',
-    title: 'Ils équipent leurs chantiers & activités avec CAREI',
+    title: 'Ils font confiance à ROULEZ UTILITAIRES',
     ratingAria: 'Note 4,9 sur 5',
     ratingValue: '4,9 / 5',
     verifiedClients: 'Clients Pro & Particuliers',
@@ -402,46 +401,46 @@ const fr: CareiDictionary = {
       {
         id: 'rev-1',
         author: 'Marc-Antoine Lefèvre',
-        companyOrCity: 'Entreprise BTP • Montpellier (34)',
+        companyOrCity: 'Artisan BTP • Clermont-Ferrand (63)',
         rating: 5,
         comment:
-          'Deux conteneurs 20 pieds One Trip livrés et posés au centimètre près sur notre base vie grâce au camion-grue. État impeccable et suivi très réactif.',
-        productLabel: 'Conteneur Maritime 20 pieds One Trip',
+          'Achat d’un utilitaire Citroën Jumpy révisé. Véhicule impeccable, papiers prêts le jour même et livraison ponctuelle sur chantier.',
+        productLabel: 'Citroën Jumpy 2.0 L2 Auto',
       },
       {
         id: 'rev-2',
         author: 'Claire & Julien Moreau',
-        companyOrCity: 'Écurie des Garrigues • Nice (06)',
+        companyOrCity: 'Écurie des Garrigues • Lyon (69)',
         rating: 5,
         comment:
-          'Achat d’un van Cheval Liberté Touring neuf. Conseils honnêtes sur le PTAC, préparation rapide et mise à disposition sans mauvaise surprise.',
-        productLabel: 'Van Cheval Liberté Touring',
+          'Achat d’un van Böckmann Master neuf. Conseils honnêtes sur le PTAC, préparation rapide et mise à disposition sans mauvaise surprise.',
+        productLabel: 'Böckmann Master WCF',
       },
       {
         id: 'rev-3',
         author: 'Sébastien Rocher',
-        companyOrCity: 'Logistique Agroalimentaire • Lyon (69)',
+        companyOrCity: 'Exploitation Agricole • Moulins (03)',
         rating: 5,
         comment:
-          'Notre reefer 20 pieds tient les -20°C sans aucun souci même en plein mois d’août. Certificat PTI fourni et technicien disponible par téléphone.',
-        productLabel: 'Conteneur Frigorifique 20 pieds',
+          'Notre tracteur John Deere 6430 Premium a été livré sur plateau dans les délais. Machine révisée et équipe disponible par téléphone.',
+        productLabel: 'John Deere 6430 Premium',
       },
       {
         id: 'rev-4',
         author: 'Hélène Vidal',
-        companyOrCity: 'Architecte Paysagiste • Aix-en-Provence (13)',
+        companyOrCity: 'Particulier • Dijon (21)',
         rating: 5,
         comment:
-          'Bungalow bureau 20 pieds bardage bois installé en une matinée. Isolation très propre et finition bien supérieure aux modulaires classiques.',
-        productLabel: 'Bungalow Modulaire Bureau',
+          'Superbe camping-car Hymer en excellent état. Accompagnement sérieux du premier appel jusqu’à la remise des clés.',
+        productLabel: 'Camping-Car Hymer EXSIS 674',
       },
     ],
   },
   landingQuoteBanner: {
     eyebrow: 'Devis express sous 24h',
-    title: 'Un projet spécifique ou une livraison camion-grue à chiffrer ?',
+    title: 'Un véhicule précis, un financement ou une livraison à chiffrer ?',
     subtitle:
-      'Indiquez le format souhaité, vos aménagements sur mesure et votre commune de livraison : notre équipe basée à Nice vous répond sous 24h.',
+      'Indiquez le modèle souhaité et votre commune de livraison : notre équipe vous répond sous 24h avec une offre détaillée.',
     ctaButton: 'Demander un devis gratuit',
   },
   quoteSection: {

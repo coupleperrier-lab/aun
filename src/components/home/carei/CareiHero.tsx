@@ -76,14 +76,14 @@ export default function CareiHero({
           fill
           priority
           sizes="100vw"
-          className="object-cover object-center opacity-45"
+          className="object-cover object-center opacity-85"
         />
         <div
-          className="absolute inset-0 bg-gradient-to-r from-[#141720]/95 via-[#141720]/82 to-[#141720]/60"
+          className="absolute inset-0 bg-gradient-to-r from-[#141720]/70 via-[#141720]/40 to-[#141720]/20"
           aria-hidden="true"
         />
         <div
-          className="absolute inset-0 bg-gradient-to-t from-[#141720] via-transparent to-[#141720]/40"
+          className="absolute inset-0 bg-gradient-to-t from-[#141720]/75 via-transparent to-[#141720]/20"
           aria-hidden="true"
         />
       </div>
@@ -128,7 +128,7 @@ export default function CareiHero({
             </div>
 
             {/* Key Metrics */}
-            <div className="mt-8 pt-6 border-t border-white/10 grid grid-cols-2 sm:grid-cols-4 gap-4">
+            <div className="mt-8 pt-6 border-t border-white/15 grid grid-cols-3 gap-4">
               {h.metrics.map((m, idx) => (
                 <div key={idx}>
                   <div className="text-lg sm:text-xl font-extrabold text-white">

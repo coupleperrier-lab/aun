@@ -73,77 +73,77 @@ export interface CareiReviewItem {
 export const CAREI_CATEGORIES: CareiCategoryMeta[] = [
   {
     slug: 'conteneurs-maritimes',
-    dbShopSlug: 'conteneur-maritime',
-    name: 'Conteneurs Maritimes',
-    shortName: 'Maritimes',
-    tagline: 'Norme ISO & CSC • 8 à 40 pieds High Cube',
+    dbShopSlug: 'vehicules-utilitaires',
+    name: 'Véhicules Utilitaires',
+    shortName: 'Utilitaires',
+    tagline: 'Fourgons, utilitaires & SUV professionnels',
     description:
-      'Conteneurs Dry neufs, 1er voyage et occasion contrôlée pour le stockage sécurisé, l’export ou l’atelier.',
-    image: '/images/carei/cat-maritime.png',
-    fallbackCount: 62,
-    startingPrice: 950,
+      'Utilitaires révisés et garantis (Citroën, Volkswagen, Renault, Mercedes) prêts à prendre la route pour vos activités.',
+    image: '/images/hero-roulez-utilitaire.png',
+    fallbackCount: 45,
+    startingPrice: 4900,
     featured: true,
   },
   {
     slug: 'remorques',
-    dbShopSlug: 'remorque-cheval',
-    name: 'Remorques & Vans',
+    dbShopSlug: 'remorques-chevaux',
+    name: 'Remorques & Vans Chevaux',
     shortName: 'Remorques & Vans',
-    tagline: 'Cheval Liberté, Debon & Böckmann',
+    tagline: 'Böckmann, Cheval Liberté & Brian James',
     description:
-      'Vans chevaux, fourgons aérodynamiques et remorques bennes hydrauliques avec suspension Pullman 2 ou WCF.',
+      'Vans chevaux, remorques porte-voitures, fourgons et bennes hydrauliques neufs et d’occasion contrôlés.',
     image: '/images/carei/cat-remorque.png',
-    fallbackCount: 36,
-    startingPrice: 1090,
+    fallbackCount: 68,
+    startingPrice: 2300,
     featured: true,
   },
   {
     slug: 'conteneurs-isoles',
-    dbShopSlug: 'conteneur-isole',
-    name: 'Conteneurs Isolés',
-    shortName: 'Isolés',
-    tagline: 'Isolation thermique & pack électricité',
+    dbShopSlug: 'caravanes',
+    name: 'Caravanes',
+    shortName: 'Caravanes',
+    tagline: 'Hobby, Adria, Kabe & Cabby',
     description:
-      'Panneaux sandwich isolants, revêtement bois et tableau électrique pré-câblé pour atelier ou stockage sensible.',
-    image: '/images/carei/cat-isole.png',
-    fallbackCount: 5,
-    startingPrice: 435,
+      'Caravanes de tourisme et grand confort toutes saisons, contrôlées et prêtes pour vos voyages.',
+    image: '/images/hero-roulez-utilitaire.png',
+    fallbackCount: 30,
+    startingPrice: 4900,
   },
   {
     slug: 'conteneurs-frigorifiques',
-    dbShopSlug: 'conteneur-refrigere',
-    name: 'Conteneurs Frigorifiques',
-    shortName: 'Frigorifiques',
-    tagline: 'Reefer -25°C à +25°C • Agro & Pharma',
+    dbShopSlug: 'camping-cars',
+    name: 'Camping-Cars',
+    shortName: 'Camping-Cars',
+    tagline: 'Hymer, Adria, Bürstner & Benimar',
     description:
-      'Groupes Carrier / Thermo King révisés avec certificat PTI, intérieur inox alimentaire et régulation précise.',
-    image: '/images/carei/cat-frigo.png',
-    fallbackCount: 9,
-    startingPrice: 357,
+      'Camping-cars profilés et intégraux révisés avec carnet d’entretien, prêts à partir.',
+    image: '/images/hero-roulez-utilitaire.png',
+    fallbackCount: 52,
+    startingPrice: 24900,
   },
   {
     slug: 'conteneurs-offshores',
-    dbShopSlug: 'conteneur-offshore',
-    name: 'Conteneurs Offshores',
-    shortName: 'Offshores',
-    tagline: 'Certifiés DNV 2.7-1 & EN 12079',
+    dbShopSlug: 'tracteurs',
+    name: 'Machines Agricoles',
+    shortName: 'Machines Agricoles',
+    tagline: 'John Deere, Valtra, Massey Ferguson & New Holland',
     description:
-      'Structures renforcées haute résistance avec élingues certifiées pour chantiers maritimes, portuaires et industriels.',
-    image: '/images/carei/cat-offshore.png',
-    fallbackCount: 4,
-    startingPrice: 1500,
+      'Tracteurs agricoles et moissonneuses-batteuses révisés pour vos exploitations.',
+    image: '/images/hero-roulez-utilitaire.png',
+    fallbackCount: 18,
+    startingPrice: 9900,
   },
   {
     slug: 'bungalows',
-    dbShopSlug: 'bungalow',
-    name: 'Bungalows & Modulaires',
-    shortName: 'Bungalows',
-    tagline: 'Bureaux de chantier, studios & bases vie',
+    dbShopSlug: 'camions',
+    name: 'Camions & Engins Lourds',
+    shortName: 'Camions & Engins',
+    tagline: 'Scania, poids lourds & matériel TP',
     description:
-      'Modules habitables clé en main isolés avec vitrages double vitrage, éclairage LED et chauffage.',
-    image: '/images/carei/cat-bungalow.png',
-    fallbackCount: 12,
-    startingPrice: 1600,
+      'Camions poids lourds, camions chevaux et engins de chantier contrôlés pour les professionnels.',
+    image: '/images/hero-roulez-utilitaire.png',
+    fallbackCount: 15,
+    startingPrice: 11500,
   },
 ];
 
@@ -325,42 +325,80 @@ export function classifyProductUniverse(
   title: string
 ): CareiCategorySlug {
   const slugSet = new Set(categorySlugs.map((s) => s.toLowerCase()));
-
-  if ([...OFFSHORE_SLUGS].some((s) => slugSet.has(s))) return 'conteneurs-offshores';
-  if ([...FRIGO_SLUGS].some((s) => slugSet.has(s))) return 'conteneurs-frigorifiques';
-  if ([...ISOLE_SLUGS].some((s) => slugSet.has(s))) return 'conteneurs-isoles';
-  if ([...BUNGALOW_SLUGS].some((s) => slugSet.has(s))) return 'bungalows';
-  if ([...REMORQUE_SLUGS].some((s) => slugSet.has(s))) return 'remorques';
-  if ([...ACCESSOIRE_SLUGS].some((s) => slugSet.has(s))) return 'accessoires';
-  if ([...MARITIME_SLUGS].some((s) => slugSet.has(s))) return 'conteneurs-maritimes';
-
   const combined = `${categoryNames.join(' ')} ${title}`.toLowerCase();
-  if (combined.includes('offshore') || combined.includes('dnv')) return 'conteneurs-offshores';
-  if (combined.includes('frigorifi') || combined.includes('reefer')) return 'conteneurs-frigorifiques';
-  if (combined.includes('isolé') || combined.includes('isole')) return 'conteneurs-isoles';
+
+  // 1. Remorques & Vans Chevaux
   if (
-    combined.includes('bungalow') ||
-    combined.includes('modulaire') ||
-    combined.includes('tiny house') ||
-    combined.includes('vestiaire') ||
-    /\bbureau\b/.test(combined)
-  ) {
-    return 'bungalows';
-  }
-  if (
+    slugSet.has('remorques') ||
+    slugSet.has('remorques-chevaux') ||
+    slugSet.has('remorque-cheval') ||
     combined.includes('remorque') ||
     combined.includes('böckmann') ||
     combined.includes('bockmann') ||
     combined.includes('cheval liberté') ||
     combined.includes('cheval liberte') ||
+    combined.includes('brian james') ||
     combined.includes('debon') ||
     /\bvan\b/.test(combined)
   ) {
     return 'remorques';
   }
-  if (combined.includes('cadenas') || combined.includes('serrure') || combined.includes('accessoire')) {
-    return 'accessoires';
+
+  // 2. Camping-Cars
+  if (
+    slugSet.has('camping-cars') ||
+    combined.includes('camping-car') ||
+    combined.includes('hymer') ||
+    combined.includes('bürstner') ||
+    combined.includes('burstner') ||
+    combined.includes('benimar') ||
+    combined.includes('adria matrix')
+  ) {
+    return 'conteneurs-frigorifiques';
   }
+
+  // 3. Caravanes
+  if (
+    slugSet.has('caravanes') ||
+    combined.includes('caravane') ||
+    combined.includes('cabby') ||
+    combined.includes('kabe') ||
+    combined.includes('hobby') ||
+    combined.includes('adria action') ||
+    combined.includes('adria adora')
+  ) {
+    return 'conteneurs-isoles';
+  }
+
+  // 4. Machines Agricoles (Tracteurs, Moissonneuses)
+  if (
+    slugSet.has('tracteurs') ||
+    slugSet.has('moissonneuses-batteuses') ||
+    slugSet.has('machines-agricoles') ||
+    combined.includes('tracteur') ||
+    combined.includes('john deere') ||
+    combined.includes('valtra') ||
+    combined.includes('massey ferguson') ||
+    combined.includes('new holland') ||
+    combined.includes('moissonneuse')
+  ) {
+    return 'conteneurs-offshores';
+  }
+
+  // 5. Camions & Engins Lourds
+  if (
+    slugSet.has('camions') ||
+    slugSet.has('camion-chevaux') ||
+    slugSet.has('engins-lourds') ||
+    combined.includes('scania') ||
+    combined.includes('camion') ||
+    combined.includes('pelle') ||
+    combined.includes('chariot')
+  ) {
+    return 'bungalows';
+  }
+
+  // 6. Véhicules Utilitaires & SUV (default)
   return 'conteneurs-maritimes';
 }
 
