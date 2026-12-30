@@ -115,18 +115,19 @@ export default function Header({
   const displayEmail = mobileContactEmail || 'info@roulezutilitaire.com';
 
   const defaultCareiMenu = [
-    { label: dict.header.nav.containers, url: '/shop?category=conteneur-maritime' },
-    { label: dict.header.nav.bungalows, url: '/shop?category=bungalow' },
-    { label: dict.header.nav.trailers, url: '/shop?category=remorque-cheval' },
+    { label: 'Annonces', url: '/shop' },
+    { label: 'Remorques & Vans', url: '/shop?category=remorque-cheval' },
+    { label: 'Financement', url: '/financement' },
+    { label: 'Blog', url: '/blog' },
     { label: dict.header.nav.faq, url: '/faq' },
     { label: dict.header.nav.contact, url: '/contact' },
   ];
 
   const containerSubmenu = [
-    { label: dict.header.containerSubmenu.maritime, url: '/shop?category=conteneur-maritime' },
-    { label: dict.header.containerSubmenu.insulated, url: '/shop?category=conteneur-isole' },
-    { label: dict.header.containerSubmenu.reefer, url: '/shop?category=conteneur-refrigere' },
-    { label: dict.header.containerSubmenu.offshore, url: '/shop?category=conteneur-offshore' },
+    { label: 'Utilitaires', url: '/shop' },
+    { label: 'Remorques & Vans Chevaux', url: '/shop?category=remorque-cheval' },
+    { label: 'Caravanes & Camping-Cars', url: '/shop?category=caravanes' },
+    { label: 'Machines Agricoles', url: '/shop?category=machines-agricoles' },
   ];
 
   const navItems = menuLinks && menuLinks.length > 0 ? menuLinks : defaultCareiMenu;

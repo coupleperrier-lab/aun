@@ -82,10 +82,10 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   const serviceAddons = isProductEligibleForServices(product as any) ? allServiceAddons : [];
   const enableBuyNow = settingsMap.ENABLE_BUY_NOW_BUTTON === 'true';
   const shippingInfo = [
-    settingsMap.SHIPPING_INFO_1 || 'Livraison camion-grue en 5 à 10 jours ouvrés en France et en Europe',
-    settingsMap.SHIPPING_INFO_2 || 'Contrôle qualité & étanchéité ISO / CSC avant départ',
-    settingsMap.SHIPPING_INFO_3 || 'Devis transport & aménagement personnalisé sous 24h',
-    settingsMap.SHIPPING_INFO_4 || 'Paiement sécurisé, virement & financement pro',
+    settingsMap.SHIPPING_INFO_1 || 'Livraison sécurisée sur plateau ou convoyage en France et en Europe',
+    settingsMap.SHIPPING_INFO_2 || 'Véhicule contrôlé, révisé et livré avec documents conformes',
+    settingsMap.SHIPPING_INFO_3 || 'Devis transport & financement personnalisé sous 24h',
+    settingsMap.SHIPPING_INFO_4 || 'Paiement sécurisé, virement & financement pro ou particulier',
   ];
 
   // Related products (same category)

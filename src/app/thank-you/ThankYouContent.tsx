@@ -14,22 +14,22 @@ export default function ThankYouContent({ initialSettings }: { initialSettings?:
   const title = initialSettings?.THANK_YOU_TITLE || 'Merci pour votre inscription !';
   const subtitle = initialSettings?.THANK_YOU_SUBTITLE || 'Votre inscription a bien été enregistrée.';
 
-  const section1Heading = initialSettings?.THANK_YOU_SECTION1_HEADING || 'Qualität und Komfort für Ihr Zuhause.';
-  const section1Text = initialSettings?.THANK_YOU_SECTION1_TEXT || 'Freuen Sie sich auf exklusive Angebote, wertvolle Expertentipps und die besten Haushaltsgeräte für ein modernes und energieeffizientes Zuhause.';
+  const section1Heading = initialSettings?.THANK_YOU_SECTION1_HEADING || 'Votre spécialiste en utilitaires, remorques & engins.';
+  const section1Text = initialSettings?.THANK_YOU_SECTION1_TEXT || 'Recevez en avant-première nos nouveaux arrivages de véhicules utilitaires, remorques, vans chevaux, caravanes, camping-cars et machines agricoles.';
 
-  const giftEyebrow = initialSettings?.THANK_YOU_GIFT_EYEBROW || 'EIN BESONDERES GESCHENK FÜR SIE';
-  const giftTitle = initialSettings?.THANK_YOU_GIFT_TITLE || 'Ihr persönlicher Willkommensrabatt!';
-  const giftDesc = initialSettings?.THANK_YOU_GIFT_DESC || 'Als Dankeschön für Ihr Vertrauen erhalten Sie einen exklusiven Rabatt auf Ihre nächste Bestellung.';
+  const giftEyebrow = initialSettings?.THANK_YOU_GIFT_EYEBROW || 'UN AVANTAGE EXCLUSIF POUR VOUS';
+  const giftTitle = initialSettings?.THANK_YOU_GIFT_TITLE || 'Votre offre de bienvenue !';
+  const giftDesc = initialSettings?.THANK_YOU_GIFT_DESC || 'Pour vous remercier de votre confiance, profitez de cet avantage sur votre prochaine commande ou réservation.';
 
-  const couponBadge = initialSettings?.THANK_YOU_COUPON_BADGE || '10% RABATT';
+  const couponBadge = initialSettings?.THANK_YOU_COUPON_BADGE || '10% DE REMISE';
   const couponCode = initialSettings?.THANK_YOU_COUPON_CODE || 'WELCOME10';
-  const couponNote = initialSettings?.THANK_YOU_COUPON_NOTE || 'Lösen Sie diesen Code einfach beim Checkout Ihrer Bestellung ein.';
+  const couponNote = initialSettings?.THANK_YOU_COUPON_NOTE || 'Utilisez ce code lors de la validation de votre commande ou communiquez-le à votre conseiller.';
 
-  const ctaText = initialSettings?.THANK_YOU_CTA_TEXT || 'PRODUKTE JETZT ENTDECKEN';
-  const ctaUrl = initialSettings?.THANK_YOU_CTA_URL || '/produkt';
+  const ctaText = initialSettings?.THANK_YOU_CTA_TEXT || 'DÉCOUVRIR NOS ANNONCES';
+  const ctaUrl = initialSettings?.THANK_YOU_CTA_URL || '/shop';
 
-  const signoffHeading = initialSettings?.THANK_YOU_SIGNOFF_HEADING || 'Qualité industrielle. Service réactif. Livraison France & Europe.';
-  const signoffText = initialSettings?.THANK_YOU_SIGNOFF_TEXT || 'Merci de votre confiance. Pour toute question sur nos conteneurs, bungalows ou remorques, notre équipe basée à Nice est à votre écoute !';
+  const signoffHeading = initialSettings?.THANK_YOU_SIGNOFF_HEADING || 'Véhicules contrôlés. Service réactif. Livraison France & Europe.';
+  const signoffText = initialSettings?.THANK_YOU_SIGNOFF_TEXT || 'Merci de votre confiance. Pour toute question sur nos utilitaires, remorques, caravanes ou machines agricoles, notre équipe basée à Cusset est à votre écoute !';
   const signoffName = initialSettings?.THANK_YOU_SIGNOFF_NAME || 'L’équipe ROULEZ UTILITAIRES';
 
   const handleCopy = async () => {

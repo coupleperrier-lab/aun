@@ -58,13 +58,12 @@ export default function MobileSidebar({
   if (!isOpen) return null;
 
   const localizedCategories = [
-    { name: dict.mobileSidebar.categories.maritime, slug: 'conteneur-maritime', icon: '📦' },
-    { name: dict.mobileSidebar.categories.insulated, slug: 'conteneur-isole', icon: '🧱' },
-    { name: dict.mobileSidebar.categories.reefer, slug: 'conteneur-refrigere', icon: '❄️' },
-    { name: dict.mobileSidebar.categories.offshore, slug: 'conteneur-offshore', icon: '⚓' },
-    { name: dict.mobileSidebar.categories.bungalow, slug: 'bungalow', icon: '🏠' },
-    { name: dict.mobileSidebar.categories.trailer, slug: 'remorque-cheval', icon: '🐴' },
-    { name: dict.mobileSidebar.categories.accessories, slug: 'accessoires', icon: '🔒' },
+    { name: 'Utilitaires', slug: 'utilitaires', icon: '🚐' },
+    { name: 'Remorques', slug: 'remorques', icon: '🛻' },
+    { name: 'Remorques Chevaux & Vans', slug: 'remorque-cheval', icon: '🐴' },
+    { name: 'Caravanes', slug: 'caravanes', icon: '🏕️' },
+    { name: 'Camping-Cars', slug: 'camping-cars', icon: '🚐' },
+    { name: 'Machines Agricoles', slug: 'machines-agricoles', icon: '🚜' },
   ];
 
   // Prefer localized CAREI core categories unless admin passed a custom compact category list (< 10 items)

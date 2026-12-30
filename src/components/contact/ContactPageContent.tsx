@@ -38,8 +38,8 @@ export default function ContactPageContent() {
             <div className="rounded-2xl bg-white border border-slate-200 p-6 sm:p-7 shadow-xs space-y-5">
               <div className="flex items-center justify-between gap-4 pb-4 border-b border-slate-100">
                 <CareiLogo variant="dark" compact />
-                <span className="rounded-full bg-slate-100 px-3 py-1 text-[11px] font-bold text-slate-700 tabular-nums">
-                  SIRET : 850 696 691 00029
+                <span className="rounded-full bg-slate-100 px-3 py-1 text-[11px] font-bold text-slate-700">
+                  Cusset (03300) • France
                 </span>
               </div>
 

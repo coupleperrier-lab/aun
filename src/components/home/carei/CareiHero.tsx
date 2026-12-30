@@ -71,7 +71,7 @@ export default function CareiHero({
       {/* Background Photo */}
       <div className="absolute inset-0">
         <Image
-          src="/images/carei/hero-depot.png"
+          src="/images/hero-roulez-utilitaire.png"
           alt="ROULEZ UTILITAIRES"
           fill
           priority
