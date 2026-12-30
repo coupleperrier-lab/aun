@@ -2,25 +2,25 @@ import type { CareiDictionary } from './types';
 
 const fr: CareiDictionary = {
   seo: {
-    homeTitle: 'ROULEZ UTILITAIRES | Conteneurs Maritimes, Bungalows & Remorques en France & Europe',
+    homeTitle: 'ROULEZ UTILITAIRES | Utilitaires, Remorques, Caravanes, Camping-Cars & Machines Agricoles',
     homeDescription:
-      'Vente de conteneurs maritimes, isolés, frigorifiques, offshores, bungalows modulaires et remorques Cheval Liberté, Debon & Böckmann. Stock permanent depuis 2021, livraison camion-grue en France et en Europe (Allemagne, Danemark, Hongrie, Slovénie, Belgique, Pays-Bas, Espagne, Norvège, Portugal, Italie).',
+      "Votre spécialiste en vente d'utilitaires, remorques, vans chevaux, caravanes, camping-cars, machines agricoles et engins lourds. Stock contrôlé à Cusset (03300), livraison en France et en Europe.",
     contactTitle: 'Contact & Devis | ROULEZ UTILITAIRES',
     contactDescription:
-      'Contactez ROULEZ UTILITAIRES au 10 cours La Fayette, 03300 Cusset FRANCE, par téléphone au +33 774367737 ou par e-mail sur info@roulezutilitaire.com pour vos conteneurs, bungalows et remorques.',
+      'Contactez ROULEZ UTILITAIRES au 10 cours La Fayette, 03300 Cusset FRANCE, par téléphone au +33 774367737 ou par e-mail sur info@roulezutilitaire.com pour vos utilitaires, remorques, caravanes et machines agricoles.',
     faqTitle: 'Questions Fréquentes (FAQ) | ROULEZ UTILITAIRES',
     faqDescription:
-      'Retrouvez toutes les réponses de ROULEZ UTILITAIRES sur nos conteneurs One Trip, neufs, occasion, réfrigérés, bungalows, tiny homes, dimensions (8 à 40 pieds), livraison grue, paiement et garanties.',
+      'Retrouvez toutes les réponses de ROULEZ UTILITAIRES sur nos véhicules utilitaires, remorques, vans chevaux, caravanes, camping-cars, machines agricoles, financement, livraison et garanties.',
     quoteTitle: 'Demander un devis gratuit | ROULEZ UTILITAIRES',
     quoteDescription:
-      'Obtenez un devis personnalisé sous 24h pour vos conteneurs maritimes, isolés, frigorifiques, bungalows modulaires ou remorques avec livraison camion-grue en France et en Europe.',
+      'Obtenez un devis personnalisé sous 24h pour vos véhicules utilitaires, remorques, caravanes, camping-cars ou machines agricoles avec livraison partout en France et en Europe.',
     shopTitle: 'Catalogue',
     shopDescription:
-      'Découvrez notre catalogue complet de conteneurs maritimes, frigorifiques, isolés, modulaires et remorques.',
+      'Découvrez notre catalogue complet de véhicules utilitaires, remorques, vans chevaux, caravanes, camping-cars et machines agricoles.',
     shopCategoryDescription: 'Commandez {category} au meilleur prix chez ROULEZ UTILITAIRES.',
   },
   header: {
-    announcement: 'Livraison & déchargement camion-grue en France & Europe • Devis sous 24h',
+    announcement: 'Livraison en France & Europe • Véhicules contrôlés & garantis • Devis sous 24h',
     nav: {
       containers: 'Conteneurs',
       bungalows: 'Bungalows',
@@ -134,52 +134,52 @@ const fr: CareiDictionary = {
     currencyBarLabel: 'Devise :',
   },
   hero: {
-    eyebrow: 'STOCK PERMANENT EN FRANCE • DEPUIS 2021',
-    titleStart: 'Vos conteneurs, bungalows & remorques ',
-    titleAccent: "livrés prêts à l'emploi.",
+    eyebrow: 'VÉHICULES UTILITAIRES, REMORQUES & ENGINS • FRANCE & EUROPE',
+    titleStart: 'DES UTILITAIRES ',
+    titleAccent: 'au prix juste !',
     subtitle:
-      "Conteneurs maritimes ISO & CSC, isolés, frigorifiques, offshores DNV, bungalows modulaires et remorques Cheval Liberté / Debon. Livraison avec camion-grue en France et dans 10 pays d'Europe pour professionnels et particuliers.",
+      "Votre spécialiste en vente d'utilitaires, remorques, vans chevaux, caravanes, camping-cars, machines agricoles et engins lourds. Véhicules révisés, garantie incluse et livraison rapide partout en France et en Europe.",
     conditionTabs: {
-      all: 'Tous',
+      all: 'Tout',
       neuf: 'Neuf',
       oneTrip: '1er Voyage',
       occasion: 'Occasion',
     },
-    unitsAvailableSuffix: 'unités contrôlées disponibles en parc',
-    searchLabel: 'Que recherchez-vous ?',
-    searchPlaceholder: 'Ex: 20 pieds, High Cube, frigo, Debon...',
-    categoryLabel: 'Catégorie',
+    unitsAvailableSuffix: 'véhicules & équipements disponibles en parc',
+    searchLabel: 'Modèle, marque ou mot-clé',
+    searchPlaceholder: 'Ex: Remorque, Van Böckmann, Hymer, Tracteur...',
+    categoryLabel: "Type d'utilitaire",
     allCategoriesOption: 'Toutes les catégories',
     budgetLabel: 'Budget maximum',
     allBudgetsOption: 'Tous les budgets',
-    maxBudgetUnder2k: "Jusqu'à 2 000 €",
-    maxBudgetUnder3500: "Jusqu'à 3 500 €",
-    maxBudgetUnder6k: "Jusqu'à 6 000 €",
-    maxBudgetUnder12k: "Jusqu'à 12 000 €",
+    maxBudgetUnder2k: "Jusqu'à 5 000 €",
+    maxBudgetUnder3500: "Jusqu'à 15 000 €",
+    maxBudgetUnder6k: "Jusqu'à 30 000 €",
+    maxBudgetUnder12k: "Jusqu'à 50 000 €",
     searchBtn: 'Rechercher',
     metrics: [
-      { value: '150+', label: 'Unités disponibles en stock', isDynamicCount: true },
-      { value: '5 à 10 j', label: 'Livraison France & Europe' },
-      { value: 'ISO & CSC', label: 'Qualité & étanchéité certifiées' },
-      { value: 'Depuis 2021', label: 'Basé à Nice • Pro & Particuliers' },
+      { value: '150+', label: 'Annonces disponibles en stock', isDynamicCount: true },
+      { value: '24h', label: 'Réponse & devis rapide' },
+      { value: 'Garantie', label: 'Véhicules révisés & contrôlés' },
+      { value: 'Cusset (03)', label: 'Livraison France & Europe' },
     ],
   },
   trustBar: [
     {
-      title: 'Certifié ISO, CSC & DNV',
-      description: 'Contrôle étanchéité, plancher et conformité avant expédition.',
+      title: 'Véhicules révisés & garantis',
+      description: 'Contrôle technique, vérification mécanique et documents conformes avant livraison.',
     },
     {
-      title: 'Livraison & déchargement grue',
-      description: 'Pose directe sur votre terrain ou chantier en France et en Europe.',
+      title: 'Livraison France & Europe',
+      description: 'Transport sécurisé sur plateau ou convoyage directement à votre adresse.',
     },
     {
       title: 'Paiement sécurisé & Financement',
-      description: 'Virement, CB ou solutions de financement pour pros et particuliers.',
+      description: 'Virement, CB ou solutions de financement souples pour pros et particuliers.',
     },
     {
       title: 'Devis détaillé sous 24h',
-      description: 'Un conseiller technique basé à Nice vous accompagne de A à Z.',
+      description: 'Un conseiller dédié basé à Cusset vous accompagne de la réservation à la livraison.',
     },
   ],
   categories: {

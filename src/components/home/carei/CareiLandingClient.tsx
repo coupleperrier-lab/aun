@@ -7,7 +7,6 @@ import CareiHero, { type HeroConditionFilter } from './CareiHero';
 import CareiTrustBar from './CareiTrustBar';
 import CareiCategoryBento from './CareiCategoryBento';
 import CareiCatalogSection from './CareiCatalogSection';
-import CareiSizeComparator from './CareiSizeComparator';
 import CareiTrailerSpotlight from './CareiTrailerSpotlight';
 import CareiDeliveryProcess from './CareiDeliveryProcess';
 import CareiTestimonials from './CareiTestimonials';
@@ -34,7 +33,6 @@ export default function CareiLandingClient({
   catalogItems,
   categoryCounts,
   categoryMinPrices,
-  sizeMinPrices,
   reviews,
   totalUnitsCount,
 }: CareiLandingClientProps) {
@@ -103,14 +101,6 @@ export default function CareiLandingClient({
     scrollToElement('catalogue');
   };
 
-  const handleFilterBySize = (keyword: string) => {
-    setCategoryFilter('all');
-    setConditionFilter('all');
-    setMaxPriceFilter('all');
-    setSearchQuery(keyword);
-    scrollToElement('catalogue');
-  };
-
   const handleResetFilters = () => {
     setCategoryFilter('all');
     setConditionFilter('all');
@@ -134,20 +124,6 @@ export default function CareiLandingClient({
     router.push(localizePath(`/demander-un-devis?${params.toString()}`, locale));
   };
 
-  const handleRequestSizeQuote = (spec: CareiSizeSpec) => {
-    const q = dict.quoteSection;
-    const locSpec = dict.sizeComparator.specs[spec.id];
-    const subject = `${q.prefillSizePrefix} ${locSpec.label}`;
-    const details = q.prefillSizeBody
-      .replace('{label}', locSpec.label)
-      .replace('{dims}', spec.extDimensions)
-      .replace('{surface}', spec.surfaceM2)
-      .replace('{volume}', spec.volumeM3);
-
-    const params = new URLSearchParams({ subject, details });
-    router.push(localizePath(`/demander-un-devis?${params.toString()}`, locale));
-  };
-
   const banner = dict.landingQuoteBanner;
 
   return (
@@ -163,6 +139,7 @@ export default function CareiLandingClient({
         setMaxPriceFilter={setMaxPriceFilter}
         onSearchSubmit={() => scrollToElement('catalogue')}
         totalUnitsCount={totalUnitsCount}
+        matchingItems={filteredItems}
       />
 
       <CareiTrustBar />
@@ -186,11 +163,81 @@ export default function CareiLandingClient({
         onRequestQuote={handleRequestItemQuote}
       />
 
-      <CareiSizeComparator
-        sizeMinPrices={sizeMinPrices}
-        onRequestSizeQuote={handleRequestSizeQuote}
-        onFilterBySize={handleFilterBySize}
-      />
+      {/* Engagements & Blog Highlights Section (Roulez Utilitaires) */}
+      <section className="py-12 sm:py-16 bg-slate-50 border-y border-slate-200/70">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            {/* Left: NOS CLIENTS EN PARLENT */}
+            <div className="rounded-2xl bg-gradient-to-br from-[#FF4D1A] to-[#EA580C] p-7 sm:p-9 text-white shadow-xl shadow-orange-600/15 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+              <div>
+                <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-orange-100">
+                  ROULEZ UTILITAIRES
+                </span>
+                <h2 className="mt-1 font-display text-2xl sm:text-3xl font-extrabold uppercase leading-tight">
+                  Nos clients<br />en parlent
+                </h2>
+              </div>
+              <ul className="space-y-2.5 text-sm font-semibold text-white">
+                {[
+                  'Satisfaction client garantie',
+                  'Assistance & suivi 24/7',
+                  'Conseils d’experts dédiés',
+                  'Écoute et accompagnement',
+                  'Véhicules & engins contrôlés',
+                ].map((point) => (
+                  <li key={point} className="flex items-center gap-2.5">
+                    <span className="w-5 h-5 rounded-full bg-black/20 flex items-center justify-center text-[11px] shrink-0">
+                      ✓
+                    </span>
+                    <span>{point}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            {/* Right: Consultez nos blogs */}
+            <div className="rounded-2xl bg-white p-7 sm:p-9 border border-slate-200 shadow-sm flex flex-col justify-between gap-5">
+              <div>
+                <span className="text-[11px] font-extrabold uppercase tracking-[0.18em] text-[#FF4D1A]">
+                  Guides & Conseils
+                </span>
+                <h2 className="mt-1 font-display text-2xl sm:text-3xl font-extrabold text-slate-900">
+                  Consultez nos blogs
+                </h2>
+                <ul className="mt-4 space-y-2.5 text-sm text-slate-600">
+                  <li>
+                    <Link href={localizePath('/blog', locale)} className="flex items-center gap-2.5 hover:text-[#FF4D1A] transition">
+                      <span className="text-[#FF4D1A] font-bold">→</span>
+                      <span>Les avantages d&apos;acheter un utilitaire ou une remorque contrôlée</span>
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href={localizePath('/blog', locale)} className="flex items-center gap-2.5 hover:text-[#FF4D1A] transition">
+                      <span className="text-[#FF4D1A] font-bold">→</span>
+                      <span>Notre engagement envers le professionnalisme et la transparence</span>
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href={localizePath('/blog', locale)} className="flex items-center gap-2.5 hover:text-[#FF4D1A] transition">
+                      <span className="text-[#FF4D1A] font-bold">→</span>
+                      <span>Guide complet pour l&apos;entretien de votre véhicule ou engin agricole</span>
+                    </Link>
+                  </li>
+                </ul>
+              </div>
+              <div>
+                <Link
+                  href={localizePath('/blog', locale)}
+                  className="inline-flex items-center gap-2 text-sm font-bold text-[#FF4D1A] hover:text-[#C2410C] transition"
+                >
+                  <span>Lire tous nos articles</span>
+                  <span aria-hidden="true">→</span>
+                </Link>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
       <CareiTrailerSpotlight
         trailers={trailerItems}
