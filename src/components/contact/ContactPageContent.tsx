@@ -1,0 +1,191 @@
+'use client';
+
+import Link from 'next/link';
+import ContactForm from './ContactForm';
+import CareiLogo from '@/components/brand/CareiLogo';
+import { localizePath } from '@/i18n/config';
+import { useCareiDict, useCareiLocale } from '@/i18n/useCareiDict';
+
+export default function ContactPageContent() {
+  const locale = useCareiLocale();
+  const dict = useCareiDict();
+  const c = dict.contact;
+
+  return (
+    <div className="min-h-screen bg-slate-50 text-slate-900 font-sans">
+      {/* Dark Architectural Hero Banner */}
+      <section className="bg-[#0B1120] text-white border-b border-slate-800">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+          <span className="inline-flex items-center gap-2 rounded-full bg-white/10 border border-white/15 px-3.5 py-1 text-[11px] font-bold tracking-[0.18em] uppercase text-orange-300">
+            <span className="h-2 w-2 rounded-full bg-[#EA580C]" />
+            <span>{c.badge}</span>
+          </span>
+          <h1 className="font-display text-3xl sm:text-5xl font-extrabold tracking-tight text-white mt-4">
+            {c.title}
+          </h1>
+          <p className="mt-4 text-sm sm:text-base text-slate-300 leading-relaxed max-w-3xl">
+            <strong className="text-white">{c.introStrong}</strong> {c.introText}
+          </p>
+        </div>
+      </section>
+
+      {/* Main 2-Column Section */}
+      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+          {/* Left Column: Coordinates, Opening Hours, RGPD */}
+          <div className="lg:col-span-5 space-y-6">
+            {/* Direct Coordinates Card */}
+            <div className="rounded-2xl bg-white border border-slate-200 p-6 sm:p-7 shadow-xs space-y-5">
+              <div className="flex items-center justify-between gap-4 pb-4 border-b border-slate-100">
+                <CareiLogo variant="dark" compact />
+                <span className="rounded-full bg-slate-100 px-3 py-1 text-[11px] font-bold text-slate-700 tabular-nums">
+                  SIRET : 850 696 691 00029
+                </span>
+              </div>
+
+              <div className="space-y-4">
+                <div className="flex items-start gap-3">
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-orange-50 text-[#EA580C]">
+                    <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.243-4.243a8 8 0 1111.314 0z" />
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                    </svg>
+                  </span>
+                  <div>
+                    <p className="text-xs font-bold uppercase tracking-wider text-slate-500">{c.addressLabel}</p>
+                    <p className="text-sm font-semibold text-[#0B1120] mt-0.5">
+                      10 cours La Fayette, 03300 Cusset FRANCE
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3">
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-orange-50 text-[#EA580C]">
+                    <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                    </svg>
+                  </span>
+                  <div>
+                    <p className="text-xs font-bold uppercase tracking-wider text-slate-500">{c.phoneLabel}</p>
+                    <a
+                      href="tel:+33774367737"
+                      className="font-display text-xl sm:text-2xl font-extrabold text-[#EA580C] hover:text-[#C2410C] transition mt-0.5 inline-block tabular-nums"
+                    >
+                      +33 774367737
+                    </a>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3">
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-orange-50 text-[#EA580C]">
+                    <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                    </svg>
+                  </span>
+                  <div>
+                    <p className="text-xs font-bold uppercase tracking-wider text-slate-500">{c.emailLabel}</p>
+                    <a
+                      href="mailto:info@roulezutilitaire.com"
+                      className="text-sm font-bold text-[#0B1120] hover:text-[#EA580C] transition mt-0.5 inline-block break-all"
+                    >
+                      info@roulezutilitaire.com
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Opening Hours Card */}
+            <div className="rounded-2xl bg-white border border-slate-200 p-6 sm:p-7 shadow-xs">
+              <h2 className="font-display text-lg font-extrabold text-[#0B1120] mb-4">
+                {c.hoursTitle}
+              </h2>
+              <dl className="divide-y divide-slate-100 text-xs sm:text-sm">
+                {c.hours.map((row) => (
+                  <div key={row.day} className="py-2 flex items-center justify-between gap-4">
+                    <dt className="font-semibold text-slate-600">{row.day}</dt>
+                    <dd
+                      className={`font-bold tabular-nums ${
+                        row.open ? 'text-[#0B1120]' : 'text-slate-400'
+                      }`}
+                    >
+                      {row.hours}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+
+            {/* GDPR Protection Summary */}
+            <div className="rounded-2xl bg-white border border-slate-200 p-6 text-xs text-slate-600 leading-relaxed space-y-2">
+              <h3 className="text-sm font-bold text-[#0B1120]">{c.gdprTitle}</h3>
+              <p>
+                {c.gdprTextBefore}{' '}
+                <strong className="text-[#0B1120]">ROULEZ UTILITAIRES</strong> {c.gdprTextAfter}{' '}
+                <a href="mailto:info@roulezutilitaire.com" className="text-[#EA580C] font-semibold hover:underline">
+                  info@roulezutilitaire.com
+                </a>
+                .
+              </p>
+              <Link
+                href={localizePath('/politique-de-confidentialite', locale)}
+                className="inline-block font-bold text-[#0B1120] hover:text-[#EA580C] transition"
+              >
+                {c.privacyLink} &rarr;
+              </Link>
+            </div>
+          </div>
+
+          {/* Right Column: Elevated Form Card + CAREI Note */}
+          <div className="lg:col-span-7 space-y-6">
+            <div className="rounded-3xl bg-white border border-slate-200 p-6 sm:p-8 shadow-sm">
+              <div className="mb-6 pb-4 border-b border-slate-100 flex flex-wrap items-center justify-between gap-3">
+                <div>
+                  <h2 className="font-display text-xl sm:text-2xl font-extrabold text-[#0B1120]">
+                    {c.formCardTitle}
+                  </h2>
+                  <p className="text-xs sm:text-sm text-slate-500 mt-1">{c.formCardSubtitle}</p>
+                </div>
+                <span className="rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 px-3 py-1 text-xs font-bold">
+                  {c.freeQuoteBadge}
+                </span>
+              </div>
+
+              <ContactForm />
+            </div>
+
+            <div className="rounded-2xl bg-slate-100 border border-slate-200/80 p-5 sm:p-6 text-xs sm:text-sm text-slate-600 leading-relaxed">
+              {c.noteTextBefore}{' '}
+              <strong className="text-[#0B1120]">ROULEZ UTILITAIRES</strong>
+              {c.noteTextAfter}
+            </div>
+          </div>
+        </div>
+
+        {/* Bottom 4-Pillar Info Strip */}
+        <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          {c.pillars.map((pillar) => (
+            <div key={pillar.eyebrow} className="rounded-2xl bg-white border border-slate-200 p-5">
+              <p className="text-xs font-extrabold uppercase tracking-wider text-[#EA580C]">
+                {pillar.eyebrow}
+              </p>
+              {pillar.href ? (
+                <a
+                  href={pillar.href}
+                  className="font-display text-base font-extrabold text-[#0B1120] hover:text-[#EA580C] transition mt-1 block break-all tabular-nums"
+                >
+                  {pillar.value}
+                </a>
+              ) : (
+                <p className="font-display text-base font-extrabold text-[#0B1120] mt-1 tabular-nums">
+                  {pillar.value}
+                </p>
+              )}
+              <p className="text-xs text-slate-500 mt-1">{pillar.subtitle}</p>
+            </div>
+          ))}
+        </div>
+      </main>
+    </div>
+  );
+}
